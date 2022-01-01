@@ -43,7 +43,7 @@
 
 - 프로젝트의 상세한 내용은 여기서 확인하세요
   - Design 위키 페이지 링크
-  - Front-End 위키 페이지 링크
+  - [Front-End 위키 페이지](https://github.com/namsick96/travelRecommendation/wiki/2.-Front-End)
   - Back-End 위키 페이지 링크
   - Model 위키 페이지 링크
 
