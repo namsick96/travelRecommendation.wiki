@@ -46,6 +46,8 @@
   - [Front-End 위키 페이지](https://github.com/namsick96/travelRecommendation/wiki/2.-Front-End)
   - [Back-End 위키 페이지 링크](https://github.com/namsick96/travelRecommendation/wiki/3.-Back-End)
   - [Model 위키 페이지 링크](https://github.com/namsick96/travelRecommendation/wiki/4.-Recommendation-Model)
+  - [Crawling 위키 페이지 링크]
+(https://github.com/namsick96/travelRecommendation/wiki/5.-Crawling)
 
 ## 7. 프로젝트 결과물
 <img width="1440" alt="스크린샷 2022-01-01 오후 2 30 46" src="https://user-images.githubusercontent.com/87167786/147844650-1f256126-8148-4473-aa22-1b662d60e3ba.png">
