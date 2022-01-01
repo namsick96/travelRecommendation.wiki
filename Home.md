@@ -1,4 +1,4 @@
-# Git Wiki Home
+# 여기올레 Git Wiki Home
 
 ## 1. 팀원 소개
 
@@ -41,7 +41,7 @@
 
 크롤링된 데이터를 csv파일로 저장해 Model, Frontend 서버에서 활용
 
-## 6. 프로젝트의 상세한 내용은 여기서 확인하세요
+## 6. 프로젝트 상세 내용
   - [Design 위키 페이지 링크](https://github.com/namsick96/travelRecommendation/wiki/1.-Design)
   - [Front-End 위키 페이지](https://github.com/namsick96/travelRecommendation/wiki/2.-Front-End)
   - [Back-End 위키 페이지 링크](https://github.com/namsick96/travelRecommendation/wiki/3.-Back-End)
