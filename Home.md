@@ -22,17 +22,17 @@
     - React-Redux 7.2.6
     - Axios 0.24.0
     - CSS3
-  - Back-End
+  - **Back-End**
     - Java 11
     - Spring boot 2.6.2
     - Python3.8
     - Flask 1.1.1
-  - Model
+  - **Model**
     - python3.8
     - Selenium
-  - AWS
+  - **AWS**
     - AWS EC2
-  - External API
+  - **External API**
     - Kakao Map API
 
 ## 5. 프로젝트 아키텍쳐
