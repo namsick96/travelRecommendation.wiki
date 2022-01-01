@@ -42,10 +42,10 @@
 크롤링된 데이터를 csv파일로 저장해 Model, Frontend 서버에서 활용
 
 - 프로젝트의 상세한 내용은 여기서 확인하세요
-  - Design 위키 페이지 링크
+  - [Design 위키 페이지 링크](https://github.com/namsick96/travelRecommendation/wiki/1.-Design)
   - [Front-End 위키 페이지](https://github.com/namsick96/travelRecommendation/wiki/2.-Front-End)
-  - Back-End 위키 페이지 링크
-  - Model 위키 페이지 링크
+  - [Back-End 위키 페이지 링크](https://github.com/namsick96/travelRecommendation/wiki/3.-Back-End)
+  - [Model 위키 페이지 링크](https://github.com/namsick96/travelRecommendation/wiki/4.-Recommendation-Model)
 
 - 프로젝트 결과물
 <img width="1440" alt="스크린샷 2022-01-01 오후 2 30 46" src="https://user-images.githubusercontent.com/87167786/147844650-1f256126-8148-4473-aa22-1b662d60e3ba.png">
@@ -55,4 +55,4 @@
 <img width="1440" alt="스크린샷 2022-01-01 오후 2 31 27" src="https://user-images.githubusercontent.com/87167786/147844676-a8efde80-6fc3-4ce2-9381-e83bd37cfd24.png">
 
 - 프로젝트 발표 링크
-  - [https://www.youtube.com/watch?v=tHB20xRZgZA](https://www.youtube.com/watch?v=tHB20xRZgZA)
+  - [발표 영상 링크](https://www.youtube.com/watch?v=tHB20xRZgZA)
