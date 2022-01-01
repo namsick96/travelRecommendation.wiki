@@ -37,7 +37,7 @@
 
 - 프로젝트 아키텍쳐
 
-![Untitled](Git%20Wiki%20Home%208421fcf83d174df7ac08083d25e37b72/Untitled.png)
+<img width="757" alt="스크린샷 2022-01-01 오후 2 26 34" src="https://user-images.githubusercontent.com/87167786/147844745-2aec6dfa-5a4c-4eb2-a3ee-b11f6f5ae4b2.png">
 
 크롤링된 데이터를 csv파일로 저장해 Model, Frontend 서버에서 활용
 
