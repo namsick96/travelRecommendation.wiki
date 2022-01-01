@@ -16,7 +16,7 @@
 
 ## 4. 프로젝트 사용 기술 스택
 
-  - Front-End
+  - **Front-End**
     - Javascript ES6
     - React 17.0.2
     - React-Redux 7.2.6
