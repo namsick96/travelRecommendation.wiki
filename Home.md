@@ -20,6 +20,7 @@
     - Javascript ES6
     - React 17.0.2
     - React-Redux 7.2.6
+    - Redux-thunk 2.4.1
     - Axios 0.24.0
     - CSS3
   - **Back-End**
